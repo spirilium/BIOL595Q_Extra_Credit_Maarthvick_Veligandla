@@ -1,0 +1,30 @@
+rep  1: original 6.9579  greedy 6.5731  GA 6.5600  optimal 6.5600
+rep  2: original 5.9663  greedy 5.5507  GA 5.5201  optimal 5.5201
+rep  3: original 5.9059  greedy 5.7324  GA 5.6732  optimal 5.6535
+rep  4: original 5.4239  greedy 5.1770  GA 5.1172  optimal 5.1088
+rep  5: original 5.9905  greedy 5.7101  GA 5.5778  optimal 5.5674
+rep  6: original 6.2628  greedy 5.9224  GA 5.7210  optimal 5.7210
+rep  7: original 5.8024  greedy 5.4609  GA 5.3582  optimal 5.3537
+rep  8: original 6.3371  greedy 6.0410  GA 5.9103  optimal 5.8731
+rep  9: original 6.8929  greedy 6.5362  GA 6.4044  optimal 6.3892
+rep 10: original 7.2004  greedy 6.7950  GA 6.6329  optimal 6.6329
+rep 11: original 6.2190  greedy 5.6310  GA 5.5884  optimal 5.5774
+rep 12: original 5.7398  greedy 5.5862  GA 5.4311  optimal 5.4196
+rep 13: original 6.8562  greedy 6.5332  GA 6.5732  optimal 6.5069
+rep 14: original 6.0532  greedy 5.7275  GA 5.6709  optimal 5.6654
+rep 15: original 6.7200  greedy 6.4097  GA 6.2813  optimal 6.2773
+rep 16: original 5.9512  greedy 5.4915  GA 5.4608  optimal 5.4569
+rep 17: original 5.9229  greedy 5.5659  GA 5.4841  optimal 5.4707
+rep 18: original 6.2409  greedy 5.9631  GA 5.9049  optimal 5.8959
+rep 19: original 6.6649  greedy 6.2135  GA 6.0533  optimal 6.0504
+rep 20: original 6.7545  greedy 6.3346  GA 6.2914  optimal 6.2863
+
+method      mean     sd
+original   6.2931  0.4839
+greedy     5.9478  0.4569
+GA         5.8607  0.4557
+optimal    5.8493  0.4523
+paired t test original vs greedy: t = 15.51, p = 3.07e-12
+paired t test original vs GA: t = 18.13, p = 1.88e-13
+paired t test greedy vs GA: t = 6.33, p = 4.47e-06
+GA reached the exact optimum in 4 of 20 replicates; greedy in 0

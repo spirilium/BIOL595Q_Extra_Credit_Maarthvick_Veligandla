@@ -1,0 +1,25 @@
+data                       k method  mean diff k max diff k       mean diff k-1 % identity
+DNA (3 kb fungal contig)   1 sample         60.0        116                60.0       40.1
+DNA (3 kb fungal contig)   1 euler           0.0          0                 0.0       40.1
+DNA (3 kb fungal contig)   2 sample        136.1        242                76.9       40.5
+DNA (3 kb fungal contig)   2 euler           0.0          0                 0.0       40.2
+DNA (3 kb fungal contig)   3 sample        243.8        308               135.2       40.4
+DNA (3 kb fungal contig)   3 euler           0.0          0                 0.0       39.9
+DNA (3 kb fungal contig)   4 sample        420.9        528               251.2       40.6
+DNA (3 kb fungal contig)   4 euler           0.0          0                 0.0       40.5
+DNA (3 kb fungal contig)   5 sample        639.3        772               419.5       40.3
+DNA (3 kb fungal contig)   5 euler           0.0          0                 0.0       40.2
+DNA (3 kb fungal contig)   6 sample        888.8        958               629.8       40.7
+DNA (3 kb fungal contig)   6 euler           0.0          0                 0.0       40.5
+protein (g9, 449 aa)       1 sample         68.2         92                68.2        6.5
+protein (g9, 449 aa)       1 euler           0.0          0                 0.0        6.1
+protein (g9, 449 aa)       2 sample        233.0        268                69.5        6.2
+protein (g9, 449 aa)       2 euler           0.0          0                 0.0        7.0
+protein (g9, 449 aa)       3 sample        320.3        360               234.1        6.9
+protein (g9, 449 aa)       3 euler           0.0          0                 0.0        7.4
+protein (g9, 449 aa)       4 sample        288.1        430               280.8       11.6
+protein (g9, 449 aa)       4 euler           0.0          0                 0.0       15.4
+protein (g9, 449 aa)       5 sample          0.0          0                 0.0      100.0
+protein (g9, 449 aa)       5 euler           0.0          0                 0.0      100.0
+protein (g9, 449 aa)       6 sample          0.0          0                 0.0      100.0
+protein (g9, 449 aa)       6 euler           0.0          0                 0.0      100.0

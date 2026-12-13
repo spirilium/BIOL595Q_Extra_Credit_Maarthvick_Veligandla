@@ -1,0 +1,4 @@
+rule               precision %  recall %  exact 5p extra bp 3p extra bp retained introns retained bp protein id %
+GT...AG                   78.6      95.4   0/12       111.4       193.9               22        85.5         91.9
+AG...GT (question)        77.3      92.8   0/12       104.3       190.8               35       109.2         90.9
+no splicing               92.6      51.9   0/12         0.0         8.4               12        41.8         51.1

@@ -1,0 +1,1 @@
+optimal ordering equals brute force on 20 of 20 trees

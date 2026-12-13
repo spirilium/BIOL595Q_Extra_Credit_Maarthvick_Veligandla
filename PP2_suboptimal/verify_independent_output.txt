@@ -1,0 +1,1 @@
+300 random pairs: 0 mismatches between the two implementations

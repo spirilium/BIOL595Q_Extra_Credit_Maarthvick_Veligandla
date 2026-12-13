@@ -1,0 +1,2 @@
+constant probability: mean true distance between leaves 106.4 (sd 28.4); coefficient of variation of terminal branches 0.97
+gamma, shape 3: mean true distance between leaves 115.6 (sd 18.7); coefficient of variation of terminal branches 0.78

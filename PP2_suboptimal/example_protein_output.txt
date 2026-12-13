@@ -1,0 +1,48 @@
+# A: g7459 (261)  B: g9831 (265)  matrix: BLOSUM62  gap open 11, extend 1
+
+## Alignment 1: score 940, length 262, identity 189/262 (72.1%), A 5-261, B 4-265
+
+g7459      5 HNVLLLGGSGKVAQLLTPLLLQRSWNVTSIIRDPAQIPGLQKLGEGQS-----GKLNVLV 59
+             |:||||||:|||::||| :||||||:||||| :| || |||:||:  :     |:|||||
+g9831      4 HHVLLLGGNGKVSRLLTLMLLQRSWDVTSIIYNPDQISGLQQLGKKPASADNYGELNVLV 63
+
+g7459     60 RSLEDVTSEAQAKSLIDEVKPDYVVWSAGAGGKGAPERTFKIDRDAASHFIRASVATPSV 119
+             |||||| ||||||||||||||||||||||||||||||||  ||||:| ||||||:||||:
+g9831     64 RSLEDVKSEAQAKSLIDEVKPDYVVWSAGAGGKGAPERTEAIDRDSAIHFIRASIATPSI 123
+
+g7459    120 TKFVMISFIGSRLKKPSWWTDEIWQEDLDTTRKVLQRYYEAKVAADQVLYEEGKKRSDFA 179
+             |||||||||  | |:  |  :  ||: | :||   |||||||: ||:||| ||||| |||
+g9831    124 TKFVMISFIRCRYKRAPWIDEAHWQQYLKSTRNHYQRYYEAKLPADKVLYVEGKKRKDFA 183
+
+g7459    180 GICLRPGALTLEPSGKVRLGKIPVAKGTSSRASVANLTALLLDAPNVKNCWIDMLDGDED 239
+             ||||||| ||:||   | ||| | |:||:|| ||| ||||||||| |||||:|:||||||
+g9831    184 GICLRPGRLTMEPVENVSLGKFPRAEGTTSRPSVAYLTALLLDAPGVKNCWLDLLDGDED 243
+
+g7459    240 PEAAVKRVVDEGVDAAEGEPFY 261
+             || |||| |:| || |||| ||
+g9831    244 PEGAVKRCVEEEVDCAEGEDFY 265
+
+## Alignment 2: score 32, length 58, identity 16/58 (27.6%), A 193-250, B 41-81
+
+g7459    193 SGKVRLGKIPVAKGTSSRASVANLTALLLDAPNVKNCWIDMLDGDEDPEAAVKRVVDE 250
+             ||  :||| |     :|  :   |  |:    :||:            ||  | ::||
+g9831     41 SGLQQLGKKP-----ASADNYGELNVLVRSLEDVKS------------EAQAKSLIDE 81
+
+## Alignment 3: score 25, length 21, identity 6/21 (28.6%), A 116-136, B 102-122
+
+g7459    116 TPSVTKFVMISFIGSRLKKPS 136
+             | :: :   | || : :  ||
+g9831    102 TEAIDRDSAIHFIRASIATPS 122
+
+## Alignment 4: score 22, length 23, identity 8/23 (34.8%), A 50-67, B 10-32
+
+g7459     50 GQSGKLN-----VLVRSLEDVTS 67
+             | :||::     :|::   ||||
+g9831     10 GGNGKVSRLLTLMLLQRSWDVTS 32
+
+## Alignment 5: score 21, length 4, identity 3/4 (75.0%), A 138-141, B 141-144
+
+g7459    138 WTDE 141
+             | ||
+g9831    141 WIDE 144
+

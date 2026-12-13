@@ -1,0 +1,3 @@
+AACGTTACGAAT k=2: 48 valid sequences, all reached True, chi square p = 0.134
+MKVLAAGLLKA k=2: 12 valid sequences, all reached True, chi square p = 0.439
+ACGACGTACGA k=3: 2 valid sequences, all reached True, chi square p = 0.351

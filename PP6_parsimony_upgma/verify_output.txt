@@ -1,0 +1,2 @@
+Fitch equals Sankoff on 200 of 200 random trees
+UPGMA reproduces ultrametric distances exactly on 50 of 50 trees

@@ -1,0 +1,1 @@
+dropped 11 windows, 109 kept; chance identity vs shuffled windows: mean 44.0%, max 52.9%

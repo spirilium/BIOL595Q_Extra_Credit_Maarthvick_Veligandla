@@ -1,0 +1,6 @@
+expected change per PAM step: 1.000%
+simulated: 1.002% of residues changed per step (2000 residues, 500 steps)
+expected identity after 80 PAM: 48.3%
+expected identity after 100 PAM: 41.2%
+expected identity after 250 PAM: 16.3%
+Newick path lengths disagree with the true distance table for 0 pairs (10 trees)

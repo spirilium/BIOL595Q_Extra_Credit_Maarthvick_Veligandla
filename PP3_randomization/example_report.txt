@@ -1,0 +1,45 @@
+# g8 copy 1: length 364 -> 364
+# total |count difference| by word length: 1:0, 2:0
+  word     original shuffled
+  SP             11       11
+  LP              7        7
+  PP              7        7
+  PL              6        6
+  PQ              6        6
+  PS              6        6
+  RR              6        6
+  SL              6        6
+  SQ              6        6
+  SS              6        6
+  LQ              5        5
+  RS              5        5
+# g9 copy 1: length 449 -> 449
+# total |count difference| by word length: 1:0, 2:0
+  word     original shuffled
+  LS              7        7
+  AS              5        5
+  DA              5        5
+  GD              5        5
+  GL              5        5
+  LE              5        5
+  NS              5        5
+  RE              5        5
+  RL              5        5
+  SP              5        5
+  SR              5        5
+  AD              4        4
+# g10 copy 1: length 436 -> 436
+# total |count difference| by word length: 1:0, 2:0
+  word     original shuffled
+  DD             11       11
+  RR             10       10
+  DR              7        7
+  RD              7        7
+  RS              7        7
+  DE              6        6
+  DV              6        6
+  GR              6        6
+  LF              6        6
+  SR              6        6
+  AS              5        5
+  EL              5        5

@@ -1,0 +1,16 @@
+genome 5000 bp, 250 reads of 100 bp, coverage 5.0, error rate 0.0, k = 21
+distinct kmers 4875, contigs 4, contigs >= 100 bp 4, longest 1931, N50 1761, total 4955
+Lander-Waterman expected contigs: 4.58
+wrote demo_clean_contigs.fa and demo_clean_connections.tsv
+wrote demo_clean_graph.png
+genome 5000 bp, 250 reads of 100 bp, coverage 5.0, error rate 0.01, k = 21
+distinct kmers 8878, contigs 546, contigs >= 100 bp 5, longest 159, N50 41, total 19798
+Lander-Waterman expected contigs: 4.58
+wrote demo_errors_contigs.fa and demo_errors_connections.tsv
+graph has 546 contigs, only drawing the 300 longest
+wrote demo_errors_graph.png
+genome 5000 bp, 400 reads of 100 bp, coverage 8.0, error rate 0.0, k = 21
+distinct kmers 4360, contigs 9, contigs >= 100 bp 7, longest 2149, N50 938, total 4540
+Lander-Waterman expected contigs: 0.66
+wrote demo_repeats_contigs.fa and demo_repeats_connections.tsv
+wrote demo_repeats_graph.png

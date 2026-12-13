@@ -1,0 +1,15 @@
+
+=== 50 PAM, 50 trees, 20 leaves, 100 residues ===
+parsimony: true length mean 260.8, parsimony length mean 231.7
+  true minus parsimony: mean 29.1, sd 11.6, parsimony recovers 89.1% of true changes; t = 17.8, p = 4.5e-23
+UPGMA RMS difference (tree distance vs true mutations): observed distances mean 20.1, sd 6.4; Kimura corrected mean 7.3, sd 2.7
+
+=== 100 PAM, 50 trees, 20 leaves, 100 residues ===
+parsimony: true length mean 516.1, parsimony length mean 405.7
+  true minus parsimony: mean 110.4, sd 34.8, parsimony recovers 79.0% of true changes; t = 22.4, p = 1.9e-27
+UPGMA RMS difference (tree distance vs true mutations): observed distances mean 60.1, sd 17.4; Kimura corrected mean 22.8, sd 17.3
+
+=== 200 PAM, 50 trees, 20 leaves, 100 residues ===
+parsimony: true length mean 1036.2, parsimony length mean 658.8
+  true minus parsimony: mean 377.4, sd 126.2, parsimony recovers 64.4% of true changes; t = 21.2, p = 2.7e-26
+UPGMA RMS difference (tree distance vs true mutations): observed distances mean 158.1, sd 41.3; Kimura corrected mean 222.0, sd 93.9

@@ -1,0 +1,20 @@
+digraph DBG {
+  rankdir=LR; node [shape=box, style=filled, fontname=Helvetica, fontsize=9];
+  ctg1 [label="ctg1\n273 bp\ncov 5.9", width=0.72, fillcolor="#9ecae1"];
+  ctg2 [label="ctg2\n184 bp\ncov 4.1", width=0.61, fillcolor="#9ecae1"];
+  ctg3 [label="ctg3\n21 bp\ncov 11.0", width=0.42, fillcolor="#fdd0a2"];
+  ctg4 [label="ctg4\n127 bp\ncov 5.5", width=0.55, fillcolor="#9ecae1"];
+  ctg5 [label="ctg5\n938 bp\ncov 8.4", width=1.49, fillcolor="#9ecae1"];
+  ctg6 [label="ctg6\n525 bp\ncov 6.0", width=1.01, fillcolor="#9ecae1"];
+  ctg7 [label="ctg7\n2149 bp\ncov 5.6", width=2.90, fillcolor="#9ecae1"];
+  ctg8 [label="ctg8\n22 bp\ncov 9.0", width=0.43, fillcolor="#fdd0a2"];
+  ctg9 [label="ctg9\n301 bp\ncov 23.1", width=0.75, fillcolor="#9ecae1"];
+  ctg1 -> ctg8;
+  ctg3 -> ctg5;
+  ctg3 -> ctg6;
+  ctg4 -> ctg8;
+  ctg5 -> ctg9;
+  ctg8 -> ctg9;
+  ctg9 -> ctg2;
+  ctg9 -> ctg3;
+}

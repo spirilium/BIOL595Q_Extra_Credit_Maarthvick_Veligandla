@@ -1,0 +1,5 @@
+7664 complete proteins of 200 to 700 residues
+1700 nonredundant proteins after the 5 letter word filter
+alignment check: 302 pairs aligned, 2 proteins replaced for identity above 30%
+training: 1200 proteins, 413358 residues
+test: 200 proteins, 67027 residues

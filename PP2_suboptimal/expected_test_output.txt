@@ -1,0 +1,22 @@
+protein paralogs g7459 vs g9831: lengths 261 and 265
+  alignment 1: score 940, rescored 940, length 262, identity 72.1%, A (5, 261), B (4, 265)
+  alignment 2: score 32, rescored 32, length 58, identity 27.6%, A (193, 250), B (41, 81)
+  alignment 3: score 25, rescored 25, length 21, identity 28.6%, A (116, 136), B (102, 122)
+  alignment 4: score 22, rescored 22, length 23, identity 34.8%, A (50, 67), B (10, 32)
+  alignment 5: score 21, rescored 21, length 4, identity 75.0%, A (138, 141), B (141, 144)
+  no shared letter pairs: True
+protein self comparison g9170: lengths 352 and 352
+  alignment 1: score 1763, rescored 1763, length 352, identity 100.0%, A (1, 352), B (1, 352)
+  alignment 2: score 1248, rescored 1248, length 305, identity 84.6%, A (1, 305), B (43, 347)
+  alignment 3: score 1248, rescored 1248, length 305, identity 84.6%, A (43, 347), B (1, 305)
+  alignment 4: score 1077, rescored 1077, length 261, identity 84.7%, A (1, 261), B (85, 345)
+  alignment 5: score 1077, rescored 1077, length 261, identity 84.7%, A (85, 345), B (1, 261)
+  no shared letter pairs: True
+DNA paralog CDS g7459 vs g9831: lengths 783 and 795
+  alignment 1: score 1592, rescored 1592, length 803, identity 67.5%, A (1, 783), B (1, 795)
+  alignment 2: score 197, rescored 197, length 496, identity 53.0%, A (35, 444), B (292, 771)
+  alignment 3: score 168, rescored 168, length 588, identity 49.3%, A (245, 774), B (14, 509)
+  alignment 4: score 135, rescored 135, length 775, identity 49.7%, A (66, 759), B (119, 789)
+  alignment 5: score 134, rescored 134, length 343, identity 50.1%, A (485, 776), B (2, 296)
+  no shared letter pairs: True
+null (100 shuffles of g9831, dipeptides kept): mean 38.4, sd 5.8, 95th percentile 49, max 53

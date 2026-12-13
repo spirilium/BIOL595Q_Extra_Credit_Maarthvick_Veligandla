@@ -1,0 +1,1 @@
+60 runs: contig count equals island count in 60; all contigs are genome substrings: True
